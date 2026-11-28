@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealRadar — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, price-checked on Nov 28, 2026, each with its store, its usual price, its discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <span class="brand-mark">▸</span> DealRadar
+    <span class="brand-sub">Black Friday Deal Finder</span>
+  </a>
+  <div class="head-search">
+    <input id="search" type="search" placeholder="Search deals — try “OLED”, “Dyson”, “AirPods”…" aria-label="Search deals">
+  </div>
+  <a class="watch-link" href="#/watchlist">★ Watchlist <span id="watch-count" class="watch-count">0</span></a>
+</header>
+
+<div class="ticker" id="ticker"></div>
+
+<main id="app"></main>
+
+<footer class="site-foot">
+  <p>Every price on this page was read on <strong>Nov 28, 2026</strong> in the Black Friday roundup named on each card — roundups that name the store and the price they checked there. Prices move fast during Black Friday weekend; tap through to the store to confirm before you buy. DealRadar is an independent finder, not a store.</p>
+  <p>Sales end: Best Buy Nov 28 · Walmart &amp; Target Nov 29 · Amazon &amp; most others Nov 30 (Cyber Monday).</p>
+</footer>
+
+<div id="compare-bar" class="compare-bar" hidden></div>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>
